@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://tyreai-backend.onrender.com/api/:path*"
+      "destination": "https://tireintelligence.onrender.com/api/:path*"
     },
     {
       "source": "/(.*)",
