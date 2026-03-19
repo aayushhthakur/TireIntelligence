@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    @apply h-full bg-navy-900 text-white font-sans;
+  }
+  * {
+    @apply border-navy-700;
+  }
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-navy-800;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-navy-600 rounded-full;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-navy-800 border border-navy-700 rounded-xl p-5;
+  }
+  .label {
+    @apply block text-xs font-medium text-slate-400 mb-1 uppercase tracking-wide;
+  }
+  .input {
+    @apply w-full bg-navy-900 border border-navy-600 rounded-lg px-3 py-2 text-sm text-white
+           placeholder-slate-500 focus:outline-none focus:border-electric focus:ring-1 focus:ring-electric/30
+           transition-colors;
+  }
+  .select {
+    @apply input appearance-none cursor-pointer;
+  }
+  .btn-primary {
+    @apply bg-electric hover:bg-electric-dark text-white font-semibold px-5 py-2.5 rounded-lg
+           transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-ghost {
+    @apply text-slate-400 hover:text-white hover:bg-navy-700 px-4 py-2 rounded-lg transition-colors text-sm;
+  }
+  .score-bar-track {
+    @apply h-2 bg-navy-700 rounded-full overflow-hidden;
+  }
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+}
